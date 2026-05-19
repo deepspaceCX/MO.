@@ -414,7 +414,7 @@ function updateDualMoodStats(stats) {
     if (!container) return;
 
     const mName = (typeof settings !== 'undefined' && settings.myName) ? settings.myName : '我';
-    const pName = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '沈星回';
+    const pName = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '祁煜';
 
     const myTotal = stats.me.total;
     const partnerTotal = stats.partner.total;
@@ -618,7 +618,7 @@ function renderMoodTrashList() {
         return;
     }
     const mName = (typeof settings !== 'undefined' && settings.myName) ? settings.myName : '我';
-    const pName = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '沈星回';
+    const pName = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '祁煜';
     const allMoods = getAllMoodOptions();
 
     list.innerHTML = moodTrash.map(item => {
@@ -943,7 +943,7 @@ function openMoodSelector(dateStr, editTarget) {
     if (weatherInput) weatherInput.value = weatherVal;
     const weatherLabel = document.getElementById('mood-weather-label');
     if (weatherLabel) {
-        var pNameW = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '沈星回';
+        var pNameW = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '祁煜';
         var mNameW = (typeof settings !== 'undefined' && settings.myName) ? settings.myName : '我';
         if (weatherLabel.firstChild) weatherLabel.firstChild.textContent = currentMoodEditTarget === 'me' ? mNameW + '的天气\u00a0' : pNameW + '的天气\u00a0';
     }

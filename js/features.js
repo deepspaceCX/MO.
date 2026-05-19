@@ -993,7 +993,7 @@ function _buildDailyGreeting() {
         var todayMood = moodDataRaw[todayStr];
         var allMoods = (typeof getAllMoodOptions === 'function') ? getAllMoodOptions() : [];
 
-        var pName = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '沈星回';
+        var pName = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '祁煜';
         var mName = (typeof settings !== 'undefined' && settings.myName) ? settings.myName : '我';
 
         var partnerMoodText = pName + ' 今天还没有记录';
@@ -1492,7 +1492,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 window.updateDynamicNames = function() {
     try {
-        var pName = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '沈星回';
+        var pName = (typeof settings !== 'undefined' && settings.partnerName) ? settings.partnerName : '祁煜';
         var mName = (typeof settings !== 'undefined' && settings.myName) ? settings.myName : '我';
 
         var tabPartner = document.getElementById('mood-tab-partner');

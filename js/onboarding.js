@@ -208,7 +208,7 @@ let isTourActive = false;
 
 const tourSteps = [
     {
-        title: "✨ 欢迎来到「乌鲁鲁星」",
+        title: "✨ 欢迎来到「MO.」",
         content: "这里是你们专属的私密空间。<br><br>这个教程共 <b>20 步</b>，带你从头到尾认识每一个功能，建议完整看完哦🥺<br><br>点击「下一步」开始吧！",
         position: 'center'
     },
@@ -233,13 +233,13 @@ const tourSteps = [
     {
         element: '#partner-avatar',
         title: "Ta 的头像",
-        content: "这里是<b>沈星回的头像</b>，同样点击可以上传更换。",
+        content: "这里是<b>祁煜的头像</b>，同样点击可以上传更换。",
         position: 'bottom'
     },
     {
         element: '#partner-name',
         title: "Ta 的昵称",
-        content: "这是<b>沈星回的昵称</b>，同样点击可以修改。",
+        content: "这是<b>祁煜的昵称</b>，同样点击可以修改。",
         position: 'bottom'
     },
     {
@@ -275,7 +275,7 @@ const tourSteps = [
     {
         element: '#continue-btn',
         title: "让 Ta 继续说",
-        content: "不知道说什么了？或者想让 Ta 多说几句？<br><br>点击这个按钮，<b>沈星回会主动找你说话。",
+        content: "不知道说什么了？或者想让 Ta 多说几句？<br><br>点击这个按钮，<b>祁煜会主动找你说话。",
         position: 'top'
     },
     {
@@ -307,7 +307,7 @@ const tourSteps = [
     {
         element: '#advanced-settings',
         title: "🚀 高级功能 — 必看！",
-        content: "<b>高级功能</b>是整个应用最强大的板块，里面有：<br>• <b>心晴手账</b>：记录每天的心情<br>• <b>信封投递</b>：给沈星回写一封信<br>• <b>纪念日</b>：倒计时 / 纪念天数<br>• <b>运势占卜</b>：每日运势<br>• <b>自定义回复</b>：让沈星回说你想听的话<br>• <b>音乐播放器</b>：背景音乐",
+        content: "<b>高级功能</b>是整个应用最强大的板块，里面有：<br>• <b>心晴手账</b>：记录每天的心情<br>• <b>信封投递</b>：给祁煜写一封信<br>• <b>纪念日</b>：倒计时 / 纪念天数<br>• <b>运势占卜</b>：每日运势<br>• <b>自定义回复</b>：让祁煜说你想听的话<br>• <b>音乐播放器</b>：背景音乐",
         position: 'bottom'
     },
     {
@@ -342,7 +342,7 @@ const tourSteps = [
     },
     {
         title: "🎉 你已掌握所有功能！",
-        content: "恭喜你完成了新手引导！现在你已经了解了「乌鲁鲁星」的全部功能。<br><br>希望你们在这里收获满满的爱与幸福 🥺💕",
+        content: "恭喜你完成了新手引导！现在你已经了解了「MO.」的全部功能。<br><br>希望你们在这里收获满满的爱与幸福 🥺💕",
         position: 'center'
     }
 ];

@@ -137,7 +137,7 @@ function loadMoreHistory() {
 
         function getDefaultSettings() {
             return {
-                partnerName: "沈星回",
+                partnerName: "祁煜",
                 myName: "我",
                 myStatus: "在线",
                 partnerStatus: "在线",
@@ -763,7 +763,7 @@ if (customIntros && customIntros.length > 0) {
         scrambleText(subEl, line2, 2000);
     }, 600);
 } else {
-    document.getElementById('welcome-title-glitch').textContent = "乌鲁鲁星";
+    document.getElementById('welcome-title-glitch').textContent = "MO.";
     document.getElementById('welcome-subtitle-scramble').textContent = "请在设置中添加开场动画";
 }
 
@@ -1967,7 +1967,7 @@ function showModal(modalElement, focusElement = null) {
                         const blob = new Blob([dataStr], { type: 'application/json;charset=utf-8' });
                         const file = new File([blob], fileName, { type: 'application/json' });
                         if (navigator.canShare && navigator.canShare({ files: [file] })) {
-                            navigator.share({ files: [file], title: '乌鲁鲁星数据导出', text: `导出日期：${new Date().toLocaleDateString()}` })
+                            navigator.share({ files: [file], title: 'MO.数据导出', text: `导出日期：${new Date().toLocaleDateString()}` })
                                 .catch(() => fallbackExport(dataStr, fileName));
                             return;
                         }

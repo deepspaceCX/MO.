@@ -8,11 +8,11 @@
         const CONSTANTS = {
             HEADER_MOTTOS: [],
             WELCOME_ANIMATIONS: [{
-                line1: "乌鲁鲁星",
+                line1: "MO.",
                 line2: "✦ 欢迎来到你的专属星球 ✦"
             },
                 {
-                    line1: "沈星回",
+                    line1: "祁煜",
                     line2: "星光照亮回家的路"
                 },
                 {
